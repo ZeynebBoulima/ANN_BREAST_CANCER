@@ -1,0 +1,2 @@
+configuration, matrice,exactitude,precision,sensibilite,f1,roc_auc
+"{'activation': 'relu', 'learning_rate': 0.05, 'n': 17, 'optimizer': 'adam'}","{'VN': 70, 'FP': 2, 'FN': 2, 'VP': 40}",0.9649122807017544,0.9523809523809523,0.9523809523809523,0.9523809523809523,0.992063492063492
