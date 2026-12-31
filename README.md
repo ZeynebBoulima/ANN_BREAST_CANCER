@@ -1,5 +1,12 @@
 # Breast Cancer Classification Using Artificial Neural Networks and Taguchi Optimization
+## Dashboard Demonstration
 
+## Dashboard Demonstration
+
+Watch the video below to discover the interactive dashboard
+and its main features.
+
+[▶ Watch the Dashboard Demo](demo/dashboard_demo.mp4)
 ## Project Overview
 
 This project focuses on developing an Artificial Neural Network (ANN) model to classify breast tumors as **benign or malignant** using the Wisconsin Diagnostic Breast Cancer (WDBC) dataset.
